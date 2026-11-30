@@ -1,0 +1,634 @@
+{
+  "instances": [
+    {
+      "id": "tiny",
+      "path": "../data/examples/tiny.vrp",
+      "vehicle_count": 2,
+      "vehicle_count_source": "Exactly two trucks, matching the saved reference routes for the team example.",
+      "distance": "euclidean",
+      "source": "Team's three-customer example (15 October 2026).",
+      "reference": {
+        "path": "../data/examples/tiny.sol",
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "Hand-checked team example; 8 units across both routes."
+      }
+    },
+    {
+      "id": "X-n101-k25",
+      "path": "../data/cache/X-n101-k25.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n101-k25.vrp",
+        "sha256": "38ba943084fc5ef2e7e681bfad2c926ec93c5870dbe2d180cc02b08f748113cb"
+      },
+      "vehicle_count": 26,
+      "vehicle_count_source": "For this demo, we require exactly 26 trucks to match the saved reference routes. The k25 in the filename is not our chosen truck count.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n101-k25.vrp",
+      "reference": {
+        "path": "../data/cache/X-n101-k25.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n101-k25.sol",
+          "sha256": "fe64a62947aa1c8379bb5a119ccdb774bb963ec50d13e5e00bee878d067e4f1c"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n101-k25.sol"
+      }
+    },
+    {
+      "id": "X-n106-k14",
+      "path": "../data/cache/X-n106-k14.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n106-k14.vrp",
+        "sha256": "4f45bbc4757f5b1f050c4af504a4f8ecccc52be553a75f375f8083fca7819bdd"
+      },
+      "vehicle_count": 14,
+      "vehicle_count_source": "For this demo, we require exactly 14 trucks to match the saved reference routes.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n106-k14.vrp",
+      "reference": {
+        "path": "../data/cache/X-n106-k14.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n106-k14.sol",
+          "sha256": "178b85db350dd82186951983ae3edf8e9a8ca8f57741f0d44c2998682249b3e5"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n106-k14.sol"
+      }
+    },
+    {
+      "id": "X-n110-k13",
+      "path": "../data/cache/X-n110-k13.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n110-k13.vrp",
+        "sha256": "d449de04a65d4803f059bc9cfc7b997df11892ebf6085ab23082b884d879e229"
+      },
+      "vehicle_count": 13,
+      "vehicle_count_source": "Exactly 13 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n110-k13.vrp",
+      "reference": {
+        "path": "../data/cache/X-n110-k13.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n110-k13.sol",
+          "sha256": "a85e4900e81b57afc1f83c1ef03790bc1d020460dfb39a0f1b356bb575dc5097"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n110-k13.sol"
+      }
+    },
+    {
+      "id": "X-n115-k10",
+      "path": "../data/cache/X-n115-k10.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n115-k10.vrp",
+        "sha256": "cba9bc7ad48a1b6f7005690b37a55c37bf37866eec77c6dbac3202ab812b3f07"
+      },
+      "vehicle_count": 10,
+      "vehicle_count_source": "Exactly 10 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n115-k10.vrp",
+      "reference": {
+        "path": "../data/cache/X-n115-k10.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n115-k10.sol",
+          "sha256": "936462819c5556ad6cab5b2fd99adf244300222dedf866a57a034d3b6295059a"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n115-k10.sol"
+      }
+    },
+    {
+      "id": "X-n120-k6",
+      "path": "../data/cache/X-n120-k6.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n120-k6.vrp",
+        "sha256": "45740da12dbaa8706aa5346662e2a794b1b925420bd0bada29c3b8099689d481"
+      },
+      "vehicle_count": 6,
+      "vehicle_count_source": "Exactly 6 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n120-k6.vrp",
+      "reference": {
+        "path": "../data/cache/X-n120-k6.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n120-k6.sol",
+          "sha256": "0c449303b1964098664a443a6dbff7270c6607f4f6fa58d63c18d32c56656f61"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n120-k6.sol"
+      }
+    },
+    {
+      "id": "X-n125-k30",
+      "path": "../data/cache/X-n125-k30.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n125-k30.vrp",
+        "sha256": "c69509c717ea1b20cb3a5ec9698baf62776a11d30d92036046ac33c9d37f51d6"
+      },
+      "vehicle_count": 30,
+      "vehicle_count_source": "Exactly 30 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n125-k30.vrp",
+      "reference": {
+        "path": "../data/cache/X-n125-k30.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n125-k30.sol",
+          "sha256": "bc1e31fd7156be59668c6eadf2318dc10a5335c9cd090bc6b30047d232840191"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n125-k30.sol"
+      }
+    },
+    {
+      "id": "X-n129-k18",
+      "path": "../data/cache/X-n129-k18.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n129-k18.vrp",
+        "sha256": "c686c1a1c9cb9ab8b44b7b01679da4eacde0167b2b590d5ec063cab01b760551"
+      },
+      "vehicle_count": 18,
+      "vehicle_count_source": "Exactly 18 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n129-k18.vrp",
+      "reference": {
+        "path": "../data/cache/X-n129-k18.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n129-k18.sol",
+          "sha256": "615a1566fc3636673e3f13ef6debc11f8daa675d323638c292f982a1e4285e33"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n129-k18.sol"
+      }
+    },
+    {
+      "id": "X-n134-k13",
+      "path": "../data/cache/X-n134-k13.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n134-k13.vrp",
+        "sha256": "09a36629156cde2db525399a74f1a2a936e53419826ccf180f6cbbc732ada70f"
+      },
+      "vehicle_count": 13,
+      "vehicle_count_source": "Exactly 13 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n134-k13.vrp",
+      "reference": {
+        "path": "../data/cache/X-n134-k13.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n134-k13.sol",
+          "sha256": "7faab7b5026e298de4fb097a92c7f8510350ffe52d0dcc4f7e30e670541f6a87"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n134-k13.sol"
+      }
+    },
+    {
+      "id": "X-n139-k10",
+      "path": "../data/cache/X-n139-k10.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n139-k10.vrp",
+        "sha256": "539314b53d5b4f52177f577f62e56f6c7a3fa33667a2742e9bf2966958a1cb0b"
+      },
+      "vehicle_count": 10,
+      "vehicle_count_source": "Exactly 10 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n139-k10.vrp",
+      "reference": {
+        "path": "../data/cache/X-n139-k10.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n139-k10.sol",
+          "sha256": "8e007421b835a86761774241a489ba29403cdef11e2a6da164f12ef8fb285a5b"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n139-k10.sol"
+      }
+    },
+    {
+      "id": "X-n143-k7",
+      "path": "../data/cache/X-n143-k7.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n143-k7.vrp",
+        "sha256": "f333e621612eb8e6e75d6a49d347a757bb14794d32879a9e19269d751d626f7c"
+      },
+      "vehicle_count": 7,
+      "vehicle_count_source": "Exactly 7 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n143-k7.vrp",
+      "reference": {
+        "path": "../data/cache/X-n143-k7.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n143-k7.sol",
+          "sha256": "4dfbecf31f5c1dd19b68a77f6b33d1ad452e845085fa9024cea532f7047d3dc7"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n143-k7.sol"
+      }
+    },
+    {
+      "id": "X-n148-k46",
+      "path": "../data/cache/X-n148-k46.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n148-k46.vrp",
+        "sha256": "024dff24b80c0df41eb82c31e7732a5dfb9d72c130d3ad76a123ed404945673f"
+      },
+      "vehicle_count": 47,
+      "vehicle_count_source": "Exactly 47 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n148-k46.vrp",
+      "reference": {
+        "path": "../data/cache/X-n148-k46.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n148-k46.sol",
+          "sha256": "384538b03d46b2ca876f30f4804438673dcb491afb0d7b4613274c9f6aab7d48"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n148-k46.sol"
+      }
+    },
+    {
+      "id": "X-n153-k22",
+      "path": "../data/cache/X-n153-k22.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n153-k22.vrp",
+        "sha256": "8e3849a5d8b3507b7830505fd3ec1bfd09449daa1651b7934df1ec485c35200a"
+      },
+      "vehicle_count": 23,
+      "vehicle_count_source": "Exactly 23 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n153-k22.vrp",
+      "reference": {
+        "path": "../data/cache/X-n153-k22.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n153-k22.sol",
+          "sha256": "a6de1a2e7e2c5cbd68f056580cd72fef8150e8375fcfaa8e9ba92e0411220607"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n153-k22.sol"
+      }
+    },
+    {
+      "id": "X-n157-k13",
+      "path": "../data/cache/X-n157-k13.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n157-k13.vrp",
+        "sha256": "d3fd75174272cb3470dd9100cbe875ffd566a3e0501f191e91b348756750f69a"
+      },
+      "vehicle_count": 13,
+      "vehicle_count_source": "Exactly 13 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n157-k13.vrp",
+      "reference": {
+        "path": "../data/cache/X-n157-k13.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n157-k13.sol",
+          "sha256": "e098577d716c9e77f7044b3c892c799936f5cc40afd3510e22c1b9609ea42822"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n157-k13.sol"
+      }
+    },
+    {
+      "id": "X-n162-k11",
+      "path": "../data/cache/X-n162-k11.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n162-k11.vrp",
+        "sha256": "b4f529560c718558d58dd57e21d4b58060b341cc3bc299d221ac500c50198031"
+      },
+      "vehicle_count": 11,
+      "vehicle_count_source": "Exactly 11 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n162-k11.vrp",
+      "reference": {
+        "path": "../data/cache/X-n162-k11.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n162-k11.sol",
+          "sha256": "02882110aba93d512864e6415ead08c4fcca222cac2980a89463f022e934fe80"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n162-k11.sol"
+      }
+    },
+    {
+      "id": "X-n167-k10",
+      "path": "../data/cache/X-n167-k10.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n167-k10.vrp",
+        "sha256": "d3611c7a1c037f116ad902d3f6e97b2f4c60a86434efc2582035d8757a9f1c31"
+      },
+      "vehicle_count": 10,
+      "vehicle_count_source": "Exactly 10 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n167-k10.vrp",
+      "reference": {
+        "path": "../data/cache/X-n167-k10.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n167-k10.sol",
+          "sha256": "e8b8c4d673c26d9d525eaad6e067dc3fccaa61f2bed6c1c8af0a36e7f8ad163b"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n167-k10.sol"
+      }
+    },
+    {
+      "id": "X-n172-k51",
+      "path": "../data/cache/X-n172-k51.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n172-k51.vrp",
+        "sha256": "49b1489635680901eb58b356a675072385bdbcd8666a720c0e1342cb09a453b6"
+      },
+      "vehicle_count": 53,
+      "vehicle_count_source": "Exactly 53 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n172-k51.vrp",
+      "reference": {
+        "path": "../data/cache/X-n172-k51.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n172-k51.sol",
+          "sha256": "e92452c528ebf3563cbcc75837c6af4f8d22e0addde1af8cdffcfce4fae44c1b"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n172-k51.sol"
+      }
+    },
+    {
+      "id": "X-n176-k26",
+      "path": "../data/cache/X-n176-k26.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n176-k26.vrp",
+        "sha256": "983acd9256b9c2a0198e94308eab6c6fc1316ab873dc0e1f64bad372c712639c"
+      },
+      "vehicle_count": 26,
+      "vehicle_count_source": "Exactly 26 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n176-k26.vrp",
+      "reference": {
+        "path": "../data/cache/X-n176-k26.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n176-k26.sol",
+          "sha256": "0da290e49ba542df9e1b9ba8de3cceb49caa9e6f0e31e793791ff6b2daad0990"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n176-k26.sol"
+      }
+    },
+    {
+      "id": "X-n181-k23",
+      "path": "../data/cache/X-n181-k23.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n181-k23.vrp",
+        "sha256": "e9d9348209ebd58fe1d7c97724f3d45f64319dd9e1a6b50b0b8fdfee16cc0c16"
+      },
+      "vehicle_count": 23,
+      "vehicle_count_source": "Exactly 23 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n181-k23.vrp",
+      "reference": {
+        "path": "../data/cache/X-n181-k23.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n181-k23.sol",
+          "sha256": "8d3be163e50854af0673bb96cc8ec41bab437dc9c3f597a6e6825e2f59e83edf"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n181-k23.sol"
+      }
+    },
+    {
+      "id": "X-n186-k15",
+      "path": "../data/cache/X-n186-k15.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n186-k15.vrp",
+        "sha256": "f02e45ef5ae4c0f25736613114fa1217ad48066fdfa8035e3c89e295699ce8a1"
+      },
+      "vehicle_count": 15,
+      "vehicle_count_source": "Exactly 15 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n186-k15.vrp",
+      "reference": {
+        "path": "../data/cache/X-n186-k15.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n186-k15.sol",
+          "sha256": "8a2cfa7409d8b6d3d15246c75e82260d0152246a2f606f10d66a85886bc583d1"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n186-k15.sol"
+      }
+    },
+    {
+      "id": "X-n190-k8",
+      "path": "../data/cache/X-n190-k8.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n190-k8.vrp",
+        "sha256": "01f09f95b77f1b475b769b64e6597509675755562dc539c2f1cec6f0210ae9a5"
+      },
+      "vehicle_count": 8,
+      "vehicle_count_source": "Exactly 8 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n190-k8.vrp",
+      "reference": {
+        "path": "../data/cache/X-n190-k8.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n190-k8.sol",
+          "sha256": "49353879ffd5fb4752366272a7c9ce1e130cc94d941b36fa9dcafac2d43eea98"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n190-k8.sol"
+      }
+    },
+    {
+      "id": "X-n303-k21",
+      "path": "../data/cache/X-n303-k21.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n303-k21.vrp",
+        "sha256": "8b31998ba5500255b3b2b81bacbe1e5467209439ca8efae9ba099e1190724dfe"
+      },
+      "vehicle_count": 21,
+      "vehicle_count_source": "Exactly 21 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n303-k21.vrp",
+      "reference": {
+        "path": "../data/cache/X-n303-k21.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n303-k21.sol",
+          "sha256": "16d9b34b3d4d4047034160972b004ecb8e63daa3ba2d7b9207303386598a85e9"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n303-k21.sol"
+      }
+    },
+    {
+      "id": "X-n502-k39",
+      "path": "../data/cache/X-n502-k39.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n502-k39.vrp",
+        "sha256": "091335fafbabacd1354df183013fa7130538bc100265986af000be6b5bc2d165"
+      },
+      "vehicle_count": 39,
+      "vehicle_count_source": "Exactly 39 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n502-k39.vrp",
+      "reference": {
+        "path": "../data/cache/X-n502-k39.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n502-k39.sol",
+          "sha256": "c5551be3e43d2127005f382781e6c43dcadf763bb38ec3210104d0dd9c485c37"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n502-k39.sol"
+      }
+    },
+    {
+      "id": "X-n1001-k43",
+      "path": "../data/cache/X-n1001-k43.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n1001-k43.vrp",
+        "sha256": "97c950e592d8a63d4f81669f1fda9762de2a79e4a213f9e7401c699a754dc492"
+      },
+      "vehicle_count": 43,
+      "vehicle_count_source": "Exactly 43 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n1001-k43.vrp",
+      "reference": {
+        "path": "../data/cache/X-n1001-k43.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n1001-k43.sol",
+          "sha256": "21ee38abc7e1b130444bd30406d5b81aba4f5a08e2c3688e9da63df0da8c2903"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n1001-k43.sol"
+      }
+    },
+    {
+      "id": "X-n200-k36",
+      "path": "../data/cache/X-n200-k36.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n200-k36.vrp",
+        "sha256": "c9524bedaf4b9aac542538ca56fffd33ae935f667f3580fbd1d61f1c2c5988f9"
+      },
+      "vehicle_count": 36,
+      "vehicle_count_source": "Exactly 36 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n200-k36.vrp",
+      "reference": {
+        "path": "../data/cache/X-n200-k36.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n200-k36.sol",
+          "sha256": "3f8afac8b869caffed19cbc3309e6667665d8ee82b59b7606602cd56bd2556b1"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n200-k36.sol"
+      }
+    },
+    {
+      "id": "X-n204-k19",
+      "path": "../data/cache/X-n204-k19.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n204-k19.vrp",
+        "sha256": "5a32c193d08072abfe967a6e7582693d44238f05a4a3814902bf893cd80044db"
+      },
+      "vehicle_count": 19,
+      "vehicle_count_source": "Exactly 19 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n204-k19.vrp",
+      "reference": {
+        "path": "../data/cache/X-n204-k19.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n204-k19.sol",
+          "sha256": "065fdbab7cc93bda761ca65024f64c4c9de534a107eb4885cb23f1a6e28539d2"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n204-k19.sol"
+      }
+    },
+    {
+      "id": "X-n209-k16",
+      "path": "../data/cache/X-n209-k16.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n209-k16.vrp",
+        "sha256": "56cc5baa783e30efe91cb22af399e16564b5433de6cd15dbb87289a72d0d024b"
+      },
+      "vehicle_count": 16,
+      "vehicle_count_source": "Exactly 16 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n209-k16.vrp",
+      "reference": {
+        "path": "../data/cache/X-n209-k16.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n209-k16.sol",
+          "sha256": "e7ee80d44fa268b7db60399526a66a1b8b6868ace256276dbf358bee672fd91d"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n209-k16.sol"
+      }
+    },
+    {
+      "id": "X-n214-k11",
+      "path": "../data/cache/X-n214-k11.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n214-k11.vrp",
+        "sha256": "06b7785ed1286046fefdead4f108e92564ab968b21eae82e79509c5e0125ffcf"
+      },
+      "vehicle_count": 11,
+      "vehicle_count_source": "Exactly 11 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n214-k11.vrp",
+      "reference": {
+        "path": "../data/cache/X-n214-k11.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n214-k11.sol",
+          "sha256": "bf27854df61c259f6752aff5faaca983c1bd7baefc5cf53bfd95828bef2aeea7"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n214-k11.sol"
+      }
+    },
+    {
+      "id": "X-n223-k34",
+      "path": "../data/cache/X-n223-k34.vrp",
+      "download": {
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n223-k34.vrp",
+        "sha256": "279877f821a1fc20e3baa0e12fd006eb898622e69b475762306b00b71e77565c"
+      },
+      "vehicle_count": 34,
+      "vehicle_count_source": "Exactly 34 trucks, the number of routes in the saved reference solution.",
+      "distance": "nearest_integer",
+      "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n223-k34.vrp",
+      "reference": {
+        "path": "../data/cache/X-n223-k34.sol",
+        "download": {
+          "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n223-k34.sol",
+          "sha256": "cdaf1bdacca24517de347aded8e6d27267807aaa9f52ccb6d788343f9f309baf"
+        },
+        "node_ids": "zero_based",
+        "kind": "best_known",
+        "source": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n223-k34.sol"
+      }
+    }
+  ]
+}

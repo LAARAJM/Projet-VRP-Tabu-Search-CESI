@@ -1,0 +1,7 @@
+# Notebooks and experiments.
+jupyterlab>=4,<5
+ipykernel>=6,<8
+nbstripout==0.9.1
+numpy==2.5.4
+vrplib==2.1.0
+matplotlib>=3.8,<4

@@ -1,0 +1,41 @@
+{
+  "instances": "instances.json",
+  "instance_ids": [
+    "X-n148-k46",
+    "X-n153-k22",
+    "X-n157-k13",
+    "X-n162-k11",
+    "X-n167-k10",
+    "X-n172-k51",
+    "X-n176-k26",
+    "X-n181-k23",
+    "X-n186-k15",
+    "X-n190-k8"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "budget": {
+    "seconds": 30.0
+  },
+  "experiments": [
+    {
+      "id": "simple",
+      "solver": "solution.solvers.simple:solve",
+      "params": {}
+    },
+    {
+      "id": "tabu",
+      "solver": "solution.solvers.tabu:solve",
+      "params": {
+        "tenure_min": 25,
+        "tenure_max": 50,
+        "restart_after": 500
+      }
+    }
+  ]
+}

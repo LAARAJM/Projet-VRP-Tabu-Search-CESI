@@ -1,0 +1,2 @@
+# Notebook outputs (charts, tables) are kept on purpose so they render on GitHub.
+*.ipynb linguist-documentation

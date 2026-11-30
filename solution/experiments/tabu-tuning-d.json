@@ -1,0 +1,28 @@
+{
+  "instances": "instances.json",
+  "instance_ids": [
+    "X-n200-k36",
+    "X-n204-k19",
+    "X-n209-k16",
+    "X-n214-k11",
+    "X-n223-k34"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "budget": {
+    "seconds": 30.0
+  },
+  "experiments": [
+    {
+      "id": "tabu-tenure-25-50-restart-500",
+      "solver": "solution.solvers.tabu:solve",
+      "params": {
+        "tenure_min": 25,
+        "tenure_max": 50,
+        "restart_after": 500
+      }
+    }
+  ]
+}

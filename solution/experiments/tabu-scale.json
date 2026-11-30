@@ -1,0 +1,32 @@
+{
+  "instances": "instances.json",
+  "instance_ids": [
+    "X-n303-k21",
+    "X-n502-k39",
+    "X-n1001-k43"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budget": {
+    "seconds": 60.0
+  },
+  "experiments": [
+    {
+      "id": "simple",
+      "solver": "solution.solvers.simple:solve",
+      "params": {}
+    },
+    {
+      "id": "tabu",
+      "solver": "solution.solvers.tabu:solve",
+      "params": {
+        "tenure_min": 25,
+        "tenure_max": 50,
+        "restart_after": 500
+      }
+    }
+  ]
+}

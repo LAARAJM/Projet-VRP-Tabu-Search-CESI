@@ -1,0 +1,47 @@
+{
+  "instances": "instances.json",
+  "instance_ids": [
+    "X-n200-k36",
+    "X-n204-k19",
+    "X-n209-k16",
+    "X-n214-k11",
+    "X-n223-k34"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "budget": {
+    "seconds": 30.0
+  },
+  "experiments": [
+    {
+      "id": "tabu-neighbors-10",
+      "solver": "solution.solvers.tabu:solve",
+      "params": {
+        "neighbors": 10
+      }
+    },
+    {
+      "id": "tabu-neighbors-40",
+      "solver": "solution.solvers.tabu:solve",
+      "params": {
+        "neighbors": 40
+      }
+    },
+    {
+      "id": "tabu-restart-500",
+      "solver": "solution.solvers.tabu:solve",
+      "params": {
+        "restart_after": 500
+      }
+    },
+    {
+      "id": "tabu-no-restart",
+      "solver": "solution.solvers.tabu:solve",
+      "params": {
+        "restart_after": 1000000000
+      }
+    }
+  ]
+}

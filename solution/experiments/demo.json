@@ -1,0 +1,9 @@
+{
+  "instances": "instances.json",
+  "instance_ids": ["tiny", "X-n101-k25", "X-n106-k14"],
+  "seeds": [0],
+  "budget": {"seconds": 1.0},
+  "experiments": [
+    {"id": "simple", "solver": "solution.solvers.simple:solve", "params": {}}
+  ]
+}
